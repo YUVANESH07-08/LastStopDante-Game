@@ -5,10 +5,10 @@
 
   <br/>
 
+  [![Download Second Edition](https://img.shields.io/badge/Download-Second%20Edition%20(v2.0.1)-E63946?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/tag/v2.0.1-pc)
   [![Play on itch.io](https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yuvanesh-r.itch.io/last-stop-dante)
   ![Platform](https://img.shields.io/badge/Platform-Windows%20PC%20%7C%20Android-00A8E8?style=for-the-badge)
   ![Engine](https://img.shields.io/badge/Engine-Godot%204-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
-  ![Edition](https://img.shields.io/badge/Edition-Second%20Edition%20(PC%20%26%20Android)-E63946?style=for-the-badge)
   ![Genre](https://img.shields.io/badge/Genre-2D%20Arcade%20Fighting-1D3557?style=for-the-badge)
 </div>
 
@@ -16,21 +16,21 @@
 
 ## 🎮 PLAY & DOWNLOAD
 
-### ⚡ Second Edition — PC & Android (`v2.0.1)
-> **Note:** Both the Windows PC and Android Second Edition builds are completed (`v2.0.1`)
+### ⚡ Second Edition — PC & Android (`v2.0.1`)
+> **Release:** Both the Windows PC and Android Second Edition builds are live in the [`v2.0.1-pc` release](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/tag/v2.0.1-pc).
 
 #### 💻 Windows PC Edition
+- **Direct Download:** [LAST STOP DANTE - Second Edition - PC.zip](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/download/v2.0.1-pc/LAST.STOP.DANTE.-.Second.Edition.-.PC.zip) (`230.39 MiB` / `241,579,362` bytes)
 - **Architecture:** Windows 64-bit
-- **Package:** `LAST STOP DANTE - Second Edition - PC.zip` (`230.39 MiB` / `241,579,362` bytes)
-- **Controls:** Full keyboard and PC gamepad/controller support (with customizable bindings)
+- **Controls:** Keyboard and PC gamepad/controller support (both fully customizable)
 - **How to Install & Run:**
   1. Download `LAST STOP DANTE - Second Edition - PC.zip`.
   2. Extract the archive to any folder on your PC.
   3. Launch **`LAST STOP DANTE.exe`**.
 
 #### 📱 Android Edition
+- **Direct Download:** [LAST STOP DANTE.apk](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/download/v2.0.1-pc/LAST.STOP.DANTE.apk) (`221.69 MiB` / `232,464,024` bytes)
 - **Requirements:** Android 7.0 or later (ARM64)
-- **Package:** `LAST STOP DANTE.apk` (`221.7 MiB` / `232,464,024` bytes)
 - **Controls:** Touchscreen controls (directional joystick + four-button combat layout)
 - **How to Install & Run (APK):**
   1. Download `LAST STOP DANTE.apk` to your Android device.
@@ -38,9 +38,10 @@
   3. When prompted, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
   4. Launch **LAST STOP: DANTE** from your app drawer (plays completely offline).
 
-### 🌐 second Edition (`v2.0.1`) & itch.io
+### 🌐 Releases & itch.io
+- **Second Edition (`v2.0.1-pc` — PC & Android):** [LastStopDante-Game `v2.0.1-pc`](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/tag/v2.0.1-pc)
 - **Play on itch.io:** [yuvanesh-r.itch.io/last-stop-dante](https://yuvanesh-r.itch.io/last-stop-dante)
-- **GitHub First Edition Release (`v1.0.0`):** [LastStopDante-Game v1.0.0](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/tag/v1.0.0)
+- **First Edition (`v1.0.0`):** [LastStopDante-Game `v1.0.0`](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/tag/v1.0.0)
 - **All Releases:** [LastStopDante-Game Releases](https://github.com/YUVANESH07-08/LastStopDante-Game/releases)
 
 ---
@@ -85,7 +86,7 @@
 - **Permanent Character & Arena Unlocks:** Completing Story Mode permanently unlocks secret characters, reward arenas, and Turf Clash / Versus modes.
 
 ### Combat, Modes & AI
-- **Improved Combat Mechanics & Fighter AI:** Responsive hitboxes, combos, super overdrive, and differentiated CPU AI personalities.
+- **Improved Combat Mechanics & Fighter AI:** Responsive hitboxes, combos, Super Overdrive, and differentiated CPU AI personalities.
 - **Turf Clash & PC Local Versus:** Battle the CPU in Turf Clash or challenge a friend locally on PC in 2-Player Versus.
 - **Dynamic Cinematic VS Loading Screen:** Full-body opposing fighter presentation before every match.
 
@@ -99,13 +100,15 @@
 
 ## 🕹️ Default PC Controls
 
-| Action | Player 1 | Player 2 |
-| :--- | :--- | :--- |
-| **Move / Jump / Crouch** | `W` `A` `S` `D` | `Arrow Keys` |
-| **Light / Heavy Attack** | `J` / `K` | `Numpad 1` / `Numpad 2` |
-| **Kick / Special** | `U` / `I` | `Numpad 4` / `Numpad 5` |
-| **Block / Dash** | `L` / `Left Shift` | `Numpad 3` / `Numpad 0` |
-| **Pause** | `Esc` | `Esc` |
+| Action | Player 1 (Keyboard) | Player 2 (Keyboard) | Gamepad / Controller |
+| :--- | :--- | :--- | :--- |
+| **Move Left / Right** | `A` / `D` | `Left` / `Right Arrow` | `Left Stick` / `D-Pad` |
+| **Jump** | `W` | `Up Arrow` | `A` / `D-Pad Up` |
+| **Guard (Block)** | `S` | `Down Arrow` | `LB` / `D-Pad Down` |
+| **Light Attack** | `J` | `I` or `Numpad 1` | `X` |
+| **Heavy Attack** | `K` | `O` or `Numpad 2` | `Y` / `B` |
+| **Super Overdrive** | `U` | `P` or `Numpad 3` | `RB` / `RT` |
+| **Pause** | `Esc` | `Esc` | `Start` |
 
 > All PC keyboard and controller button mappings can be customized in the **Settings** menu.
 
