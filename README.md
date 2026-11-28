@@ -1,110 +1,83 @@
 # ⚡ LAST STOP: DANTE
 
-<p align="center">
-  <img src="screenshots/cover_art.png" width="520" alt="Last Stop: Dante — Cover Art" />
-</p>
+<div align="center">
+  <img src="screenshots/cover_art.png" alt="Last Stop: Dante Cover Art" width="100%" />
 
-<p align="center">
-  <a href="https://yuvanesh-r.itch.io/last-stop-dante"><img src="https://img.shields.io/badge/Play_on-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Platform-Windows%20PC%20%7C%20Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Engine-Godot%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Complete%20v1.0-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Genre-2D%20Arcade%20Fighter-E02424?style=for-the-badge" />
-</p>
+  <br/>
 
-> **"Building beyond the screen — turning imagination into interactive experiences."**
-
-An adrenaline-fueled 2D cyberpunk arcade street-fighting game built with Godot 4. Featuring high-impact martial arts combat, Super Overdrive meters, multi-tier enemy rounds, dynamic hit sparks, cinematic transitions, and a fully customizable drag-and-drop touch control layout for mobile.
+  [![Play on itch.io](https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yuvanesh-r.itch.io/last-stop-dante)
+  ![Platform](https://img.shields.io/badge/Platform-Windows%20PC%20%7C%20Android%20(Testing)-00A8E8?style=for-the-badge)
+  ![Engine](https://img.shields.io/badge/Engine-Godot%204-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
+  ![Edition](https://img.shields.io/badge/Edition-Second%20Edition%20(v2.0.1--pc)-E63946?style=for-the-badge)
+  ![Genre](https://img.shields.io/badge/Genre-2D%20Arcade%20Fighting-1D3557?style=for-the-badge)
+</div>
 
 ---
 
 ## 🎮 PLAY & DOWNLOAD
 
-Choose your platform:
+### 🌐 Play / Download First Edition (`v1.0.0`)
+- **Play on itch.io:** [yuvanesh-r.itch.io/last-stop-dante](https://yuvanesh-r.itch.io/last-stop-dante)
+- **GitHub Releases (`v1.0.0`):** [LastStopDante-Game Releases](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/tag/v1.0.0)
 
-* 📱 **[Download Android APK (Direct)](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/latest)** *(159 MB — High-performance native APK, full widescreen support)*
-* 💻 **[Download Windows PC Build](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/latest)** *(378 MB — Plug-and-play desktop edition)*
-* 🕹️ **[Play & Review on itch.io](https://yuvanesh-r.itch.io/last-stop-dante)** *(Official Indie Game Page)*
+### 💻 Windows PC — Second Edition (`v2.0.1-pc`)
+- **Build Status:** Completed and manually approved (`LAST STOP DANTE.exe`, Windows 64-bit Compatibility renderer).
+- **Release Status:** Staged in a **private GitHub draft release** (`v2.0.1-pc`) pending final distribution-rights clearance for third-party/bundled media assets.
+- **Package:** `LAST STOP DANTE - Second Edition - PC.zip` (`241,579,362` bytes / `230.39 MiB`)
+- **SHA-256:** `D27CB64E6806E6070917B4E0F0074FA568139AC06A369CCF218F850A9C90F9B1`
 
-### 📱 Android Installation Instructions:
-1. Download **`LastStopDante.apk`** directly to your phone.
-2. Tap on the downloaded APK to install.
-3. If prompted by Android, allow **"Install unknown apps"** for your browser / file manager.
-4. Launch **Last Stop: Dante** and jump straight into the fights!
+#### How to Install & Run (Windows PC)
+1. Download `LAST STOP DANTE - Second Edition - PC.zip`.
+2. Extract the archive to any folder on your PC.
+3. Launch **`LAST STOP DANTE.exe`**.
 
-### 💻 Windows PC Instructions:
-1. Download **`LastStopDante-Windows.zip`**.
-2. Extract the ZIP folder anywhere on your computer.
-3. Double-click **`LastStopDante.exe`** to launch immediately. *(No installation required)*
+### 📱 Android Edition — Second Edition
+- **Status:** Android implementation is complete and currently undergoing **physical device testing** (public APK release pending verification).
 
 ---
 
 ## 📸 Screenshots & Showcase
 
-<p align="center">
-  <img src="screenshots/main_menu.jpg" width="48%" alt="Main Menu" />
-  <img src="screenshots/versus_loading.jpg" width="48%" alt="Story Mode Clash" />
-</p>
-<p align="center">
-  <img src="screenshots/gameplay_arcade.jpg" width="97%" alt="Combat Arena" />
-</p>
+<div align="center">
+  <img src="screenshots/verified_screen2_main_menu.png" alt="Main Menu" width="48%" />
+  <img src="screenshots/verified_screen3_char_select.png" alt="Character Selection" width="48%" />
+  <br/>
+  <img src="screenshots/verified_screen1_combat_hud.png" alt="Combat HUD" width="48%" />
+  <img src="screenshots/versus_loading.jpg" alt="Cinematic VS Loading Screen" width="48%" />
+  <br/>
+  <img src="screenshots/verified_screen5_victory.png" alt="Victory Screen" width="48%" />
+  <img src="screenshots/verified_screen6_settings.png" alt="PC Settings & Controls" width="48%" />
+</div>
 
 ---
 
-## 🥊 Key Game Features
+## 🥊 Second Edition Key Features
 
-- **Mobile First Touch Controls**: Virtual D-Pad (Jump, Guard, Left, Right) and combat buttons (Light Strike, Heavy Kick, Super Overdrive) with an in-game drag-and-drop HUD customizer.
-- **Edge-to-Edge Widescreen Rendering**: Dynamically scales across modern 18:9, 19.5:9, 20:9, and ultra-wide mobile aspect ratios with zero black bars.
-- **Dynamic Combat System**: Light/heavy strikes, crouch sweeps, anti-air jumps, directional blocking, and cinematic hit spark VFX.
-- **Super Overdrive Voltage Meter**: Build energy with landed attacks and unleash room-clearing Super Strikes when the meter hits MAX VOLT.
-- **Fighter Roster**:
-  - `Dante` — The Underworld Brawler & Vanguard
-  - `Cap Man` — The High-Agility Striker
-  - `Mug` — Heavy-Hitting Bruiser
-  - `Playboy` — Flashy Tech Specialist
-  - `Profes` — Tactical Counter-Attacker
-  - `Virat` — Relentless Pressure Fighter
-- **Multiple Game Modes**:
-  - **Story Mode**: Multi-round subway brawl against gang syndicates and bosses.
-  - **Turf Clash**: Battle across campus and urban arenas for territorial dominance.
-  - **Local 2-Player Versus (PC)**: Shared-keyboard direct 1v1 combat.
+- **7 Playable Fighters (Including Unlockable Secret Fighter Ashley):** Distinct speed, power, and defense profiles, custom animations, and **14 signature victory animations**.
+- **Complete Story Mode:** 11 playable encounters across 12 chapters with narrative dialogue scenes, playable flashbacks, 16 Story audio cues, persistent checkpoints (`Continue` & `New Story`), two-phase final boss, full attributions/credits, and post-credits cliffhanger.
+- **12 Integrated Fighting Arenas:** 6 default unlocked arenas plus 6 Story Mode reward arenas, enhanced with **Stage 6B dynamic environmental lighting, contact shadows, and weather/particle effects**.
+- **Dynamic Cinematic VS Loading Screen:** Full-body opposing fighter presentation with subway terminal atmosphere and minimal red nameplates.
+- **Multiple Game Modes:** Story Mode, Turf Clash / Arcade, and Local 2-Player Versus with differentiated CPU AI personalities and live match statistics.
+- **Customizable PC Controls & Settings:** Rebindable keyboard controls, audio, display, and gameplay settings with persistent save data.
 
 ---
 
-## 🕹️ Controls Reference
+## 🕹️ Default PC Controls
 
-### 📱 Mobile Touch Controls
-- **Virtual D-Pad (Left)**: Directional movement, Jump (Up), and Crouch/Guard (Down).
-- **Combat Cluster (Right)**:
-  - `L` — Light Strike (Punch combo)
-  - `H` — Heavy Strike (High-impact kick)
-  - `SP` — Super Overdrive Attack (Activates when meter is charged)
-- **Settings & Controls**: Drag and position every button anywhere on your screen with instant position memory.
+| Action | Player 1 | Player 2 |
+| :--- | :--- | :--- |
+| **Move / Jump / Crouch** | `W` `A` `S` `D` | `Arrow Keys` |
+| **Light / Heavy Attack** | `J` / `K` | `Numpad 1` / `Numpad 2` |
+| **Kick / Special** | `U` / `I` | `Numpad 4` / `Numpad 5` |
+| **Block / Dash** | `L` / `Left Shift` | `Numpad 3` / `Numpad 0` |
+| **Pause** | `Esc` | `Esc` |
 
-### 💻 PC Keyboard Controls
-
-| Action | Player 1 (Primary) | Player 2 (Local 1v1) |
-|---|---|---|
-| **Move Left / Right** | `A` / `D` | `Left Arrow` / `Right Arrow` |
-| **Jump** | `W` | `Up Arrow` |
-| **Crouch / Guard** | `S` | `Down Arrow` |
-| **Light Strike** | `J` | `I` |
-| **Heavy Strike** | `K` | `O` |
-| **Super / Kick** | `U` | `P` |
-| **Pause Menu** | `Escape` | `Escape` |
+> All PC keybindings can be customized in the **Settings** menu.
 
 ---
 
 ## 👤 Creator & Dossier
 
-* **Creator**: Yuvanesh R
-* **Designation**: `DANTE ARCHIVES // CREATOR FILE 001`
-* **itch.io**: [@yuvanesh-r](https://yuvanesh-r.itch.io/)
-* **GitHub**: [@YUVANESH07-08](https://github.com/YUVANESH07-08)
-* **LinkedIn**: [Yuvanesh R](https://www.linkedin.com/in/yuvanesh-r-6915b7380/)
-
----
-
-<p align="center">
-  <i>Developed with Godot Engine 4. Dedicated to classic arcade fighters.</i>
-</p>
+- **Developer:** **Yuvanesh R**
+- **Repository:** [github.com/YUVANESH07-08/LastStopDante-Game](https://github.com/YUVANESH07-08/LastStopDante-Game)
+- **itch.io:** [yuvanesh-r.itch.io/last-stop-dante](https://yuvanesh-r.itch.io/last-stop-dante)
