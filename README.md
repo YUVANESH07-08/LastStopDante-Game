@@ -1,7 +1,8 @@
 # ⚡ LAST STOP: DANTE
 
 <div align="center">
-  <img src="screenshots/cover_art.jpg" alt="Last Stop: Dante Cover Art" width="100%" />
+  <img src="screenshots/cover_art.jpg" alt="Last Stop: Dante Second Edition Cover Art" height="420" />
+  <img src="screenshots/cover_art.png" alt="Last Stop: Dante Classic Cover Art" height="420" />
 
   <br/>
 
