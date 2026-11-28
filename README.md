@@ -22,7 +22,6 @@
 #### 💻 Windows PC Edition
 - **Architecture:** Windows 64-bit
 - **Package:** `LAST STOP DANTE - Second Edition - PC.zip` (`230.39 MiB` / `241,579,362` bytes)
-- **SHA-256:** `D27CB64E6806E6070917B4E0F0074FA568139AC06A369CCF218F850A9C90F9B1`
 - **Controls:** Full keyboard and PC gamepad/controller support (with customizable bindings)
 - **How to Install & Run:**
   1. Download `LAST STOP DANTE - Second Edition - PC.zip`.
