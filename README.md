@@ -17,7 +17,7 @@
 ## 🎮 PLAY & DOWNLOAD
 
 ### ⚡ Second Edition — PC & Android (`v2.0.1)
-> **Note:** Both the Windows PC and Android Second Edition builds are complete and staged together in the **GitHub draft release** (`v2.0.1-pc`) pending final distribution-rights clearance for third-party/bundled media assets.
+> **Note:** Both the Windows PC and Android Second Edition builds are completed (`v2.0.1`)
 
 #### 💻 Windows PC Edition
 - **Architecture:** Windows 64-bit
