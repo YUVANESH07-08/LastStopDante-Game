@@ -38,7 +38,7 @@
   3. When prompted, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
   4. Launch **LAST STOP: DANTE** from your app drawer (plays completely offline).
 
-### 🌐 First Edition (`v1.0.0`) & itch.io
+### 🌐 second Edition (`v2.0.1`) & itch.io
 - **Play on itch.io:** [yuvanesh-r.itch.io/last-stop-dante](https://yuvanesh-r.itch.io/last-stop-dante)
 - **GitHub First Edition Release (`v1.0.0`):** [LastStopDante-Game v1.0.0](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/tag/v1.0.0)
 - **All Releases:** [LastStopDante-Game Releases](https://github.com/YUVANESH07-08/LastStopDante-Game/releases)
