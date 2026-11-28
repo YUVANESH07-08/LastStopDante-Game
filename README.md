@@ -1,7 +1,7 @@
 # ⚡ LAST STOP: DANTE
 
 <div align="center">
-  <img src="screenshots/cover_art.png" alt="Last Stop: Dante Cover Art" width="100%" />
+  <img src="screenshots/cover_art.jpg" alt="Last Stop: Dante Cover Art" width="100%" />
 
   <br/>
 
