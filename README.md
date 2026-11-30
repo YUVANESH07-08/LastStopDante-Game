@@ -21,7 +21,7 @@
 > **Release:** Both the Windows PC and Android Second Edition builds are live in the [`v2.0.1-pc` release](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/tag/v2.0.1-pc).
 
 #### 💻 Windows PC Edition
-- **Direct Download:** [LAST STOP DANTE - Second Edition - PC.zip](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/download/v2.0.1-pc/LAST.STOP.DANTE.-.Second.Edition.-.PC.zip) (`230.39 MiB` / `241,579,362` bytes)
+- **Direct Download:** [LAST STOP DANTE - Second Edition - PC.zip](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/download/v2.0.1-pc/LAST.STOP.DANTE.-.Second.Edition.-.PC.zip) (`192.33 MiB` / `201,667,916` bytes)
 - **Architecture:** Windows 64-bit
 - **Controls:** Keyboard and PC gamepad/controller support (both fully customizable)
 - **How to Install & Run:**
@@ -30,7 +30,7 @@
   3. Launch **`LAST STOP DANTE.exe`**.
 
 #### 📱 Android Edition
-- **Direct Download:** [LAST STOP DANTE.apk](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/download/v2.0.1-pc/LAST.STOP.DANTE.apk) (`221.69 MiB` / `232,464,024` bytes)
+- **Direct Download:** [LAST STOP DANTE.apk](https://github.com/YUVANESH07-08/LastStopDante-Game/releases/download/v2.0.1-pc/LAST.STOP.DANTE.apk) (`183.65 MiB` / `192,568,556` bytes)
 - **Requirements:** Android 7.0 or later (ARM64)
 - **Controls:** Touchscreen controls (directional joystick + four-button combat layout)
 - **How to Install & Run (APK):**
